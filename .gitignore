@@ -1,0 +1,30 @@
+# Compiled class files
+*.class
+
+# Data files (generated at runtime)
+bookings.txt
+rooms.txt
+
+# JavaFX downloaded files (users download separately)
+javafx-sdk-*/
+javafx.zip
+
+# IDE specific files
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+*~
+
+# Logs
+*.log
+
+# Backup files
+*.bak
+*.swp
